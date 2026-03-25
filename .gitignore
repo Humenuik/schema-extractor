@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing & coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# AI agent files
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Environment / secrets
+.env
+.env.local
+
+# Large schema release data (vendor binary/RDF files)
+schema/
+
+# Output JSON (keep schema JSONLDs via schema/ ignore above)
+*.json
+
+# Office documents
+INSTRUCTIONS.docx
+
+# Logs
+logs/
+*.log
+
+# Spreadsheets & office temp files
+*.xlsx
+~$*.xlsx
+*.docx
+~$*.docx
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+desktop.ini
